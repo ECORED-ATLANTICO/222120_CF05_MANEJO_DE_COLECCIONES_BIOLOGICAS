@@ -10,7 +10,6 @@
       h1 Introducción
     
     img(data-aos="fade-up", src="@/assets/curso/introduccion/1.png", alt="")
-    
     .row.justify-content-center.z-2
       .col-lg-10.p-4(data-aos="fade-down")
         div.banner-text.shadow.mb-3

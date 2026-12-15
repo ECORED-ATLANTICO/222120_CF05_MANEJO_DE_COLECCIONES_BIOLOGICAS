@@ -65,6 +65,23 @@ figcaption, table caption
     padding: 20px 30px
     margin-top: -80px 
 
+.z-2
+  z-index: 2
+  position: relative
+
+.fullwidth-bg
+  display: none
+  @media screen and (min-width: 768px)
+    display: block
+  position: relative
+  z-index: 0
+
+  &--1::after
+    top: 0
+    left: -55px
+    position: absolute
+    content: url('../assets/curso/common/bg-1.png')
+
 .bg-primario-p5
   background-color: $color-primario-p5
 .bg-primario-p10
@@ -94,6 +111,11 @@ figcaption, table caption
   background-repeat: no-repeat
 .bg-img-contenido
   background-image: url('../assets/curso/common/bg-contenido.png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+.bg-slider
+  background-image: url('../assets/curso/common/bg-slider.png')
   background-size: cover
   background-position: center
   background-repeat: no-repeat
@@ -262,6 +284,36 @@ figcaption, table caption
 .tabs-a
   @media screen and (min-width: $bp-min-lg)
     .col-lg-4.col-xl-3
-      width: 30% !important
+      width: 35% !important
     .col-lg-8.col-xl-9
-      width: 70% !important
+      width: 65% !important
+
+.tarjetas-up
+  &__content
+    cursor: pointer
+    position: relative
+    overflow: hidden
+    border-radius: 10px
+    background-color: $color-primario-p10
+    &:hover
+      .tarjetas-up__content__image
+        top: 0
+    &__image
+      position: absolute
+      width: 100%
+      height: 100%
+      left: 0
+      top: -100%
+      transition: top 0.3s ease-in-out
+      img
+        width: 100%
+        height: 100%
+
+.slyder-a
+  &__btn--sigt, &__btn--atrs
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+
+  .slyder-a__bullets__item
+    background-color: $color-acento-contenido
+    border-color: $color-acento-contenido
