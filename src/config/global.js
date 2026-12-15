@@ -1,19 +1,10 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
+    Name: 'Técnicas para el alistamiento de recursos y la recolección de especímenes de audio ',
+    Description:
+      'Este componente formativo aborda los lineamientos técnicos, científicos y normativos para la planeación, captura, análisis y curaduría de especímenes de audio de la biodiversidad. El aprendiz desarrolla capacidades en bioacústica y ecoacústica, manejo de equipos y programas especializados (<em>Raven Pro y Audacity</em>), muestreo activo y pasivo, control de ruido, georreferenciación (SIG) y gestión de metadatos (<em>Darwin Core</em>), contribuyendo a la preservación del patrimonio bioacústico nacional, conforme a la normativa ambiental y de seguridad y salud en el trabajo.',
+    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
-    imagenesDecorativasBanner: [
-      {
-        clases: ['banner-principal-decorativo-1', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.svg',
-      },
-      {
-        clases: ['banner-principal-decorativo-2', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.svg',
-      },
-    ],
   },
   menuPrincipal: {
     menu: [
@@ -31,13 +22,24 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Tema 1',
+        titulo: 'Registro acústico',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Subtema 1',
+            titulo: 'Características y alcances',
             hash: 't_1_1',
+          },
+          {
+            numero: '1.2',
+            titulo: 'Parámetros y condiciones de captura',
+            hash: 't_1_2',
+          },
+          {
+            numero: '1.3',
+            titulo:
+              'Protocolos de calidad de audio y técnicas de control de ruido',
+            hash: 't_1_3',
           },
         ],
       },

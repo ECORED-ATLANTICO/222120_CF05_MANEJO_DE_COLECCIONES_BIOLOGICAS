@@ -41,7 +41,7 @@ figcaption, table caption
 
 .banner-interno__fondo
   background-image: url("../assets/curso/banner_interno.png") !important
-  background-color: $color-primario !important
+  background-color: $color-primario-p10 !important
 .banner-principal .tarjeta
   @media screen and (max-width: $bp-max-md)
     background-image: url("../assets/curso/portada/fondo-banner-principal-sm.png") !important
@@ -54,56 +54,214 @@ figcaption, table caption
 /**************************************************************/
 /***CUSTOM STYLES***/
 /**************************************************************/
-.p-full-width
-  padding: 3rem 3.5rem!important;
-.bg-full-width
+
+.banner-text
+  position: relative
+  border-radius: 10px
+  padding: 20px
+  margin-top: -30px
+  background-color: $white
+  @media screen and (min-width: $bp-min-md)
+    padding: 20px 30px
+    margin-top: -80px 
+
+.bg-primario-p5
+  background-color: $color-primario-p5
+.bg-primario-p10
+  background-color: $color-primario-p10
+.bg-secundario
+  background-color: $color-secundario
+.bg-secundario-s5
+  background-color: $color-secundario-s5
+.bg-secundario-s10
+  background-color: $color-secundario-s10
+.bg-terciario
+  background-color: $color-terciario
+.bg-botones
+  background-color: $color-acento-botones
+.bg-botones-a5
+  background-color: $color-acento-botones-a5
+.bg-terciario-t5
+  background-color: $color-terciario-t5
+.bg-contenido-a5
+  background-color: $color-acento-contenido-a5
+.bg-grad-sec-cont
+  background: linear-gradient(90deg, rgba(231, 244, 246, 0.98) 0%, rgba(253, 235, 245, 1) 100%)
+.bg-img-primario
+  background-image: url('../assets/curso/common/bg-primario.png')
   background-size: cover
+  background-position: center
   background-repeat: no-repeat
-  background-position: bottom
-  margin-inline: -3.3rem
-.bg-fondo
-  &-1
-    //background-image: url(../assets/curso/bg/3.svg)
-.bg-color
-  &-1
-    background-color: $color-primario
+.bg-img-contenido
+  background-image: url('../assets/curso/common/bg-contenido.png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
 
+.imgw-60
+  width: 60px
+  margin: 0 auto
+.imgw-128
+  width: 128px
+  margin: 0 auto
+.imgw-100
+  width: 100px
+  margin: 0 auto
+.imgw-125
+  width: 125px
+  margin: 0 auto
+.imgw-190
+  width: 190px
+  margin: 0 auto
+.imgw-245
+  width: 245px
+  margin: 0 auto
+.imgwh
+  width: auto
+  height: auto
+  max-height: 190px
+  max-width: 152px
+  margin: auto
 
+.titulo-con-imagen
+  display: flex
+  align-items: center
+  position: relative
+.titulo-con-imagen__fondo
+  background: linear-gradient(90deg,rgba(231, 244, 246, 0.98) 0%, rgba(246, 249, 235, 1) 50%, rgba(218, 230, 179, 1) 100%)
+  border-radius: 20px
+  padding: 10px 20px
+  display: inline-flex
+  align-items: center
+.titulo-con-imagen__imagen
+  position: absolute
+  left: -10px
+  width: 75px
+.titulo-con-imagen__texto
+  margin: 0
+  padding-left: 55px
 
+.row-table
+  &__line
+    position: relative
+    margin-left: 30px
+    padding: 15px 20px 15px 40px
 
+  &__img
+    width: 53px
+    position: absolute
+    left: 0
+    top: 50%
+    transform: translate(-50%, -50%)
 
+.bg-audio
+  background: url('../assets/curso/common/bg-audio.png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
 
+.tarjeta-audio
+  background-color: $white
+  &__texto
+    color: $color-sistema-texto !important
 
-/**************************************************************/
-/*Media Queries*/  
-/**************************************************************/
+  .tarjeta-audio__input input[type=range]
+    background-color: $color-acento-contenido !important
 
-//// DESKTOP SMALL 1400--------------------------------------
-@media screen and (max-width: $bp-min-xxl)
-  .mb-cus
-    margin-bottom: 2em  !important 
+  .audio__btn
+    background-color: $color-acento-botones !important
 
-//// TABLET 992--------------------------------------
-@media screen and (max-width: $bp-max-md)
-  .mb-cus
-    margin-bottom: 2em  !important  
-  .col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
-    width: 90% !important
+  &__tiempo
+    color: $color-sistema-texto !important
 
-  
- 
-  
-//// TABLET MINI 768--------------------------------------
-@media screen and (max-width: $bp-min-md)
-  .mb-cus
-    margin-bottom: 2em  !important  
+.slyder-f
+  align-items: center
+  border-radius: 20px
 
-  
+  &__slyde
+    padding: 10px !important
 
-//// MOBILE 576--------------------------------------
-@media screen and (max-width: $bp-min-sm)
-  .mb-cus
-    margin-bottom: 2em  !important
+  .slyder-f__main
+    width: 70%
 
-  
- 
+    @media (min-width: 769px)
+      width: 80%
+
+.slyder-f__btn
+  height: 46px
+  width: 46px
+  max-width: 46px
+  background-color: $color-acento-botones
+  border-radius: 50%
+  padding: 0 !important
+  margin: 0 auto
+  .fa-chevron-left
+    font-size: 18px
+  .fa-chevron-right
+    font-size: 18px
+
+.acordion
+  .acordion__activo
+    background-color: $color-secundario-s10
+
+  .acordion__accion__btn--b
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+
+.linea-tiempo-d
+  &__item__content
+    background-color: $color-secundario-s5
+    padding: .5rem
+  &__item--selected
+    .linea-tiempo-d__item__content
+      background-color: $color-secundario-s10
+    .linea-tiempo-d__item__number
+      color: $color-sistema-texto !important
+  &__item__number
+    background-color: $color-secundario-s5
+
+.cursor-pointer.crd_hover_txt
+  cursor: pointer
+.crd_hover_txt
+  position: relative  
+  padding: 0 !important
+  overflow: hidden !important  
+  &:hover    
+    .crd_hover_txt--body   
+      transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1) 
+      transform: translateY(0)
+
+  .crd_hover_txt--body
+    position: absolute
+    padding: 1.5rem
+    bottom: 0    
+    transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1)
+    transform: translateY(calc( 100% - 3.85rem ))
+    background-color: $color-primario-p10
+    p
+      font-size: 0.9em
+  @media (min-width:1200px) and (max-width:1400px)  
+    .crd_hover_txt--body
+      p
+        font-size: 0.85em
+
+.custom-hover-card
+  .crd_hover_txt--body
+    transform: translateY(calc( 100% - 3.5rem ))
+    p
+      font-size: 0.85em
+
+.tabs-a__tab
+  background-color: $color-primario
+  &.tabs-a__tab__selected
+    background-color: $color-primario-p20
+    color: $white
+    &::before
+      background-color: $color-primario-p20
+
+.tabs-a
+  @media screen and (min-width: $bp-min-lg)
+    .col-lg-4.col-xl-3
+      width: 30% !important
+    .col-lg-8.col-xl-9
+      width: 70% !important
