@@ -206,22 +206,6 @@
 
     p.mb-0 Estas medidas permiten obtener registros de mejor calidad para su estudio bioacústico y ecoacústico. 
     
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      
-
 </template>
 
 <script>

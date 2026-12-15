@@ -275,6 +275,9 @@ figcaption, table caption
 
 .tabs-a__tab
   background-color: $color-primario
+  &:hover
+    background-color: $color-primario-p20
+    color: $white
   &.tabs-a__tab__selected
     background-color: $color-primario-p20
     color: $white
@@ -287,6 +290,12 @@ figcaption, table caption
       width: 35% !important
     .col-lg-8.col-xl-9
       width: 65% !important
+.tabs-a.tabs-wide
+  @media screen and (min-width: $bp-min-lg)
+    .col-lg-4.col-xl-3
+      width: 42% !important
+    .col-lg-8.col-xl-9
+      width: 58% !important
 
 .tarjetas-up
   &__content
