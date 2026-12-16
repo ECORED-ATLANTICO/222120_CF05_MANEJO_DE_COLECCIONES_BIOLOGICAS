@@ -120,6 +120,9 @@ figcaption, table caption
   background-position: center
   background-repeat: no-repeat
 
+.imgw-36
+  width: 36px
+  margin: 0 auto
 .imgw-60
   width: 60px
   margin: 0 auto
@@ -186,6 +189,7 @@ figcaption, table caption
   background-color: $white
   &__texto
     color: $color-sistema-texto !important
+    font-style: normal !important
 
   .tarjeta-audio__input input[type=range]
     background-color: $color-acento-contenido !important
@@ -261,17 +265,11 @@ figcaption, table caption
     transform: translateY(calc( 100% - 3.85rem ))
     background-color: $color-primario-p10
     p
-      font-size: 0.9em
-  @media (min-width:1200px) and (max-width:1400px)  
+      font-size: 0.69em
+  @media (min-width:768px)
     .crd_hover_txt--body
       p
         font-size: 0.85em
-
-.custom-hover-card
-  .crd_hover_txt--body
-    transform: translateY(calc( 100% - 3.5rem ))
-    p
-      font-size: 0.85em
 
 .tabs-a__tab
   background-color: $color-primario

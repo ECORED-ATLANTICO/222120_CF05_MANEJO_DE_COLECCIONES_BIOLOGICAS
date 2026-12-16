@@ -139,6 +139,48 @@ export default {
           },
         ],
       },
+      {
+        nombreRuta: 'tema7',
+        numero: '7',
+        titulo: 'Gestión de información bioacústica y ecoacústica',
+        desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '7.1',
+            titulo: 'Tipos de datos acústicos y metadatos',
+            hash: 't_7_1',
+          },
+          {
+            numero: '7.2',
+            titulo:
+              'Estándar Darwin Core (DwC) y formato de migración IAvH-CSA',
+            hash: 't_7_2',
+          },
+          {
+            numero: '7.3',
+            titulo: 'Tipos y técnicas de <em>software</em>',
+            hash: 't_7_3',
+          },
+        ],
+      },
+      {
+        nombreRuta: 'tema8',
+        numero: '8',
+        titulo: 'Normativa ambiental y de seguridad y salud en el trabajo',
+        desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '8.1',
+            titulo: 'Normativa ambiental',
+            hash: 't_8_1',
+          },
+          {
+            numero: '8.2',
+            titulo: 'Normativa de seguridad y salud en el trabajo',
+            hash: 't_8_2',
+          },
+        ],
+      },
     ],
     subMenu: [
       {

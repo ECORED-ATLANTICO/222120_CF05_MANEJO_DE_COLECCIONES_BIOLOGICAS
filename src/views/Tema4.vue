@@ -115,7 +115,7 @@
           img(data-aos="fade-down-right", src="@/assets/curso/tema4/7.png", alt="")
     
     p Antes de iniciar una grabación, verifique que el alistamiento de sus recursos esté completo.  
-    p.mb-5 Consulte el podcast «Antes de pulsar grabar», que presenta una situación práctica sobre la preparación de equipos para el trabajo de campo. Después revisar su contenido, escriba tres comprobaciones que realizaría antes de una salida y explique qué problema permite prevenir cada una. 
+    p.mb-4 Consulte el podcast «Antes de pulsar grabar», que presenta una situación práctica sobre la preparación de equipos para el trabajo de campo. Después revisar su contenido, escriba tres comprobaciones que realizaría antes de una salida y explique qué problema permite prevenir cada una. 
     .row.justify-content-center.align-items-center.z-2
       .col-lg-8
         .bg-audio.rounded-4.p-4.py-xl-0

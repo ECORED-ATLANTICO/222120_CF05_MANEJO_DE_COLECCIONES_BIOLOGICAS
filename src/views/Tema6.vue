@@ -101,27 +101,11 @@
         .cajon.color-acento-contenido.p-4
           p.mb-0 Una vez revisados los registros y documentadas sus condiciones de captura, se organiza la información para su gestión y posible ingreso a una colección científica. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 </template>
 
 <script>
 export default {
-  name: 'Tema5',
+  name: 'Tema6',
   data: () => ({
     // variables de vue
   }),
