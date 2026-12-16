@@ -83,14 +83,61 @@ export default {
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: 'Tema 4',
+        titulo: 'Equipos y tecnologías de grabación bioacústica',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '4.1',
+            titulo: 'Características técnicas',
+            hash: 't_4_1',
+          },
+          {
+            numero: '4.2',
+            titulo: 'Criterios de selección',
+            hash: 't_4_2',
+          },
+          {
+            numero: '4.3',
+            titulo: 'Protocolos para grabación',
+            hash: 't_4_3',
+          },
+        ],
       },
       {
         nombreRuta: 'tema5',
         numero: '5',
-        titulo: 'Tema 5',
+        titulo: 'Sistema de información geográfica y georreferenciación',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '5.1',
+            titulo: 'Cálculo de la posición de fauna a distancia',
+            hash: 't_5_1',
+          },
+          {
+            numero: '5.2',
+            titulo: 'Fundamento trigonométrico del azimut',
+            hash: 't_5_2',
+          },
+        ],
+      },
+      {
+        nombreRuta: 'tema6',
+        numero: '6',
+        titulo: 'Muestreo acústico',
+        desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '6.1',
+            titulo: 'Protocolos de diseño',
+            hash: 't_6_1',
+          },
+          {
+            numero: '6.2',
+            titulo: 'Definición de las unidades y el esfuerzo de muestreo',
+            hash: 't_6_2',
+          },
+        ],
       },
     ],
     subMenu: [

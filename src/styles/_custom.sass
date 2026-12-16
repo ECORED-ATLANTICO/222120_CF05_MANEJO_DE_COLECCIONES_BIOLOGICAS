@@ -326,3 +326,13 @@ figcaption, table caption
   .slyder-a__bullets__item
     background-color: $color-acento-contenido
     border-color: $color-acento-contenido
+
+ul.checklist
+  li
+    position: relative
+    margin-bottom: 7px
+    &::before
+      position: absolute
+      left: -15px
+      top: -2px
+      content: url('../assets/curso/common/green-disc.svg')
