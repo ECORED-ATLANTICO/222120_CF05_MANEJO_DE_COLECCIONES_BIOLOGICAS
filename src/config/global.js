@@ -43,7 +43,6 @@ export default {
           },
         ],
       },
-
       {
         nombreRuta: 'tema2',
         numero: '2',
@@ -224,14 +223,96 @@ export default {
   },
   glosario: [
     {
-      termino: 'Término',
-      significado: 'Definición',
+      termino: 'Frecuencia pico (fpico)',
+      significado:
+        'Frecuencia en la que una señal sonora concentra la mayor cantidad de energía de su espectro de potencia.',
+    },
+    {
+      termino: 'Geofonía',
+      significado:
+        'Sonidos no biológicos generados por elementos naturales inanimados del entorno, como la lluvia, el viento, el agua en movimiento y los truenos.',
+    },
+    {
+      termino: 'Georreferenciación',
+      significado:
+        'Proceso de asignación de coordenadas geográficas o proyectadas a un lugar, registro o espécimen para documentar su ubicación espacial.',
+    },
+    {
+      termino: 'Metadatos',
+      significado:
+        'Información estructurada que describe el origen, las condiciones y las características de un espécimen o archivo digital.',
+    },
+    {
+      termino: 'Monitoreo acústico pasivo (MAP)',
+      significado:
+        'Técnica de muestreo no invasiva mediante grabadoras autónomas fijas programadas para registrar sonidos ambientales sin la presencia directa del observador.',
+    },
+    {
+      termino: 'Paisaje sonoro',
+      significado:
+        'Suma de todas las señales acústicas (biofonía, geofonía y antropofonía) que confluyen en un espacio geográfico y en un momento determinado.',
+    },
+    {
+      termino: 'Tasa de muestreo',
+      significado:
+        'Número de muestras tomadas por segundo de una señal analógica para convertirla en una señal digital.',
+    },
+    {
+      termino: 'Trazabilidad',
+      significado:
+        'Capacidad de rastrear y verificar la historia, la ubicación y el procesamiento de un espécimen desde su recolección en campo hasta su depósito definitivo.',
+    },
+    {
+      termino: 'Ultrasonido',
+      significado:
+        'Ondas sonoras con frecuencias superiores al límite de audición humana, generalmente por encima de 20 kHz.',
     },
   ],
   referencias: [
     {
-      referencia: 'REF',
-      link: 'LINK',
+      referencia:
+        'Arcila-Pérez, L. F., Barona-Cortés, E., Marín-Zúñiga, D., Martínez-Medina, D., David-Gutiérrez, D., Gómez-Morales, D. A., Mendoza-Henao, A., & Pantoja-Sánchez, H. (2024). Protocolo de grabación, procesamiento y depósito de especímenes de audio. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.',
+      link: '',
+    },
+    {
+      referencia:
+        'Carreño, M. F., Castaño Rivera, A., Castiblanco, H. D., Lozano Flórez, J., Tobón, J. C., Cifuentes Acevedo, S., Gómez Rangel, S. Y., & Reyes-Amaya, N. (2026). Manual para la toma de muestras biológicas en mamíferos silvestres con fines de investigación y vigilancia de patógenos virales por laboratorio. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt; Instituto Nacional de Salud.',
+      link: '',
+    },
+    {
+      referencia:
+        'Martínez-Medina, D., Acevedo-Charry, O., Medellín-Becerra, S., Rodríguez-Fuentes, J., López-Casas, S., Muñoz-Duque, S., Rivera-Correa, M., López-Aguirre, Y., Vargas-Salinas, F., Laverde-R., O., & Rodríguez-Posada, M. E. (2021). Estado, desarrollo y tendencias de los estudios en acústica de la fauna en Colombia. Biota Colombiana, 22(1), 7–25.',
+      link: 'https://revistas.humboldt.org.co/index.php/biota/article/view/882/969',
+    },
+    {
+      referencia:
+        'Ministerio de Ambiente y Desarrollo Sostenible. (2013, 27 de junio). Decreto 1376 de 2013: Por el cual se reglamenta el permiso de recolección de especímenes de especies silvestres de la diversidad biológica con fines de investigación científica no comercial. Diario Oficial n.º 48.834.',
+      link: 'https://www.minambiente.gov.co/documento-entidad/decreto-1376-de-2013/',
+    },
+    {
+      referencia:
+        'Muñoz García, C. I., Rendón Franco, E., López Díaz, O., Ruiz Romero, R. A., Aréchiga Ceballos, N., Villanueva García, C., Rodas-Martínez, A. Z., Valle Lira, C., Trillanes, C., & Arellano Aguilar, O. (2016). Colecta y conservación de muestras de fauna silvestre en condiciones de campo. Universidad Autónoma Metropolitana, Unidad Xochimilco.',
+      link: 'https://casadelibrosabiertos.uam.mx/contenido/contenido/Libroelectronico/colecta_fauna_silvestre.pdf',
+    },
+    {
+      referencia:
+        'Soto, J. (2025, 22 de abril). Cómo georreferenciar avistamientos de fauna en campo con QGIS y <em>apps</em> SIG móviles. Geoinnova.',
+      link: 'https://geoinnova.org/blog-territorio/como-georreferenciar-avistamientos-de-fauna-en-campo-con-qgis-y-apps-sig-moviles/',
+    },
+    {
+      referencia:
+        'Soto-Calderón, I. D., Salazar-Meneses, M. F., Maldonado, A. M., Mendoza, A. P., Del Valle-Useche, C. M., & Ussa-Pérez, D. A. (Eds.). (2023). Guía para la colecta de muestras biológicas de especies silvestres para análisis genéticos (Versión 1.0). Universidad de Antioquia.',
+      link: 'https://www.entropika.org/_files/ugd/beb95d_82c3f05cb21a465b8e0f5e7656b4a04d.pdf',
+    },
+    {
+      referencia:
+        'Tovar García, J. D., & Acevedo-Charry, O. (2021). Conjunto de datos de monitoreo acústico pasivo en la Reserva Natural Los Yátaros, Gachantivá, Boyacá, Colombia. Biota Colombiana, 22(1), 200–208.',
+      link: 'https://doi.org/10.21068/c2021.v22n01a13',
+    },
+    {
+      referencia:
+        'Villarreal, H., Álvarez, M., Córdoba, S., Escobar, F., Fagua, G., Gast, F., Mendoza, H., Ospina, M., & Umaña, A. M. (2004). Manual de métodos para el desarrollo de inventarios de biodiversidad. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.',
+      link: 'https://www.zin.ru/Animalia/Coleoptera/pdf/villareal_et_al_2004.pdf',
     },
   ],
   creditos: [
