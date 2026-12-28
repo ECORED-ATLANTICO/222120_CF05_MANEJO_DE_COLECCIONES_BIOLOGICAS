@@ -212,7 +212,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/dist.pdf',
+        download: 'downloads/222120_CF05_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -416,8 +416,8 @@ export default {
           centro: 'Instituto Alexander Von Humboldt',
         },
         {
-          nombre: 'Jair Coll Gallardo',
-          cargo: 'Evaluador Instruccional',
+          nombre: 'María Fernanda Morales',
+          cargo: 'Evaluadora Instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -436,14 +436,34 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Alexander Rafael Acosta Bedoya',
-          cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Zuleidy María Ruiz Torres',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
         },
         {
-          nombre: 'Nelson Iván Vera Briceño',
+          nombre: 'Juan Felipe Cuenca Chacón',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locutora',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'German Acosta Ramo',
+          cargo: 'Locutor',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'Carlos Eduardo Garavito Parada',
           cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
         },
       ],
     },
