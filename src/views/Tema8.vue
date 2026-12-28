@@ -63,7 +63,7 @@
     
     separador
     #t_8_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
-      h2 8.2 Normativa de seguridad y salud en el trabajo
+      h2 8.2 Gestión de seguridad y salud en el trabajo
 
     .row.justify-content-center.align-items-center.mb-4
       .col-lg-1.d-none.d-lg-block
@@ -76,13 +76,16 @@
     TabsA.bg-primario-p20.mb-4.z-2
       .tarjeta.bg-primario-p10.p-4(titulo="Riesgos biológicos")
         div.p-4
-          p.mb-0 Peligro: exposición a agentes zoonóticos, picaduras de insectos vectores, mordeduras de serpientes y contacto con fauna. Medidas: utilice botas, ropa de cobertura y los elementos de protección definidos para cada tarea. La manipulación de fauna debe estar autorizada y a cargo de personal capacitado. La valoración de salud ocupacional determina las necesidades de vacunación, incluidas rabia, fiebre amarilla o tétanos, según la exposición. Aplique los procedimientos de limpieza y desinfección. 
+          p.mb-0 #[strong Peligro:] exposición a agentes zoonóticos, picaduras de insectos vectores, mordeduras de serpientes y contacto con fauna. 
+          p.mb-0 #[strong Medidas:] utilice botas, ropa de cobertura y los elementos de protección definidos para cada tarea. La manipulación de fauna debe estar autorizada y a cargo de personal capacitado. La valoración de salud ocupacional determina las necesidades de vacunación, incluidas rabia, fiebre amarilla o tétanos, según la exposición. Aplique los procedimientos de limpieza y desinfección. 
       .tarjeta.bg-primario-p10.p-4(titulo="Riesgos físicos y ambientales")
         div.p-4
-          p.mb-0 Peligro: pendientes, lluvia, exposición solar, caídas y desplazamientos nocturnos. Medidas: planifique la ruta y los horarios, disponga de iluminación apropiada, mantenga comunicación por radio o satélite cuando corresponda y revise las alertas meteorológicas. Aplique los protocolos institucionales de desplazamiento en parejas y respuesta ante emergencias. 
+          p.mb-0 #[strong Peligro:] pendientes, lluvia, exposición solar, caídas y desplazamientos nocturnos. 
+          p.mb-0 #[strong Medidas:] planifique la ruta y los horarios, disponga de iluminación apropiada, mantenga comunicación por radio o satélite cuando corresponda y revise las alertas meteorológicas. Aplique los protocolos institucionales de desplazamiento en parejas y respuesta ante emergencias. 
       .tarjeta.bg-primario-p10.p-4(titulo="Riesgos ergonómicos")
         div.p-4
-          p.mb-0 Peligro: fatiga y posturas prolongadas al sostener micrófonos o parábolas. Medidas: ajuste la carga y utilice arneses, monopiés o soportes compatibles. Organice pausas y cambios de postura según la tarea. Los soportes de suspensión antivibración contribuyen además a reducir el ruido de manipulación.  
+          p.mb-0 #[strong Peligro:] fatiga y posturas prolongadas al sostener micrófonos o parábolas. 
+          p.mb-0 #[strong Medidas:] ajuste la carga y utilice arneses, monopiés o soportes compatibles. Organice pausas y cambios de postura según la tarea. Los soportes de suspensión antivibración contribuyen además a reducir el ruido de manipulación.  
 
     .bg-botones.mb-4.z-2(data-aos="fade-up")
       .row.justify-content-center.align-items-center
@@ -120,8 +123,6 @@
             td #[strong Equipos de registro acústico]
             td Aplicar limpieza compatible con micrófonos, cables y grabadoras; evitar líquidos o productos que los deterioren. 
             td Mantener la funcionalidad y reducir la transferencia de suciedad entre sitios. 
-
-    p La aplicación de los requisitos ambientales y de las medidas de bioseguridad contribuye a un monitoreo responsable de la biodiversidad y fortalece el desempeño del aprendiz del SENA en el trabajo de campo. 
 
     .bloque-texto-g.bloque-texto-g--inverso.color-terciario.p-3.p-sm-4.p-md-5.mb-5
       .bloque-texto-g__img(

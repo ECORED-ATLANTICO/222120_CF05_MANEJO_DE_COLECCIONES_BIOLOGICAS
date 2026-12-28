@@ -23,12 +23,12 @@
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
       .col-xl-9
         TabsA.bg-primario-p20.mb-4.z-2.tabs-wide
-          .tarjeta.bg-primario-p10.p-4.py-5(titulo="Insectos (<em>Orthoptera, Diptera y Hemiptera</em>)")
+          .tarjeta.bg-primario-p10.p-4.py-5(titulo="Insectos (Orthoptera, Diptera y Hemiptera)")
             div.p-4
               p.mb-0 En los ortópteros, el sonido se produce principalmente por estridulación, mediante el frotamiento de estructuras especializadas, como el fémur posterior contra las tegminas o los bordes de las alas entre sí. Estas emisiones cumplen funciones de comunicación, cortejo y territorialidad. 
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Peces")
             div.p-4
-              p.mb-0 Los teleósteos soníferos, como Prochilodus magdalenae y especies de la familia Sciaenidae, producen sonidos mediante músculos asociados a la vejiga natatoria o por estridulación faríngea. Se registran con hidrófonos piezoeléctricos. Los Gymnotiformes generan descargas eléctricas de baja intensidad para electrolocalización y comunicación, registradas mediante sondas bioeléctricas. 
+              p.mb-0 Los teleósteos soníferos, como #[em Prochilodus magdalenae] y especies de la familia Sciaenidae, producen sonidos mediante músculos asociados a la vejiga natatoria o por estridulación faríngea. Se registran con hidrófonos piezoeléctricos. Los Gymnotiformes generan descargas eléctricas de baja intensidad para electrolocalización y comunicación, registradas mediante sondas bioeléctricas. 
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Anuros")
             div.p-4
               p.mb-0 Producen sonidos mediante el paso del aire desde los pulmones a través de la laringe. Estas emisiones se amplifican mediante el saco vocal, que puede ser subgular o par. Sus vocalizaciones cumplen funciones de reproducción, comunicación y defensa territorial. 
@@ -37,10 +37,10 @@
               p.mb-0 Producen sonidos mediante la siringe, ubicada en la bifurcación de la tráquea. En los oscines, su musculatura permite producir cantos aprendidos, mientras que en los suboscines los cantos son principalmente innatos y la estructura suele ser más sencilla. 
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Mamíferos no voladores")
             div.p-4
-              p.mb-0 : Producen vocalizaciones mediante el aparato laríngeo y el flujo de aire pulmonar. En los primates, estas estructuras permiten generar repertorios acústicos complejos relacionados con la cohesión social, la comunicación y la defensa territorial. 
-          .tarjeta.bg-primario-p10.p-4.py-5(titulo="Quirópteros (<em>Chiroptera</em>)")
+              p.mb-0 Producen vocalizaciones mediante el aparato laríngeo y el flujo de aire pulmonar. En los primates, estas estructuras permiten generar repertorios acústicos complejos relacionados con la cohesión social, la comunicación y la defensa territorial. 
+          .tarjeta.bg-primario-p10.p-4.py-5(titulo="Quirópteros (Chiroptera)")
             div.p-4
-              p.mb-0 : Producen vocalizaciones laríngeas especializadas, generalmente en pulsos de alta frecuencia, emitidos por la boca o las fosas nasales. En algunas especies, la hoja nasal interviene en la orientación y dirección de estas señales utilizadas para la ecolocalización. 
+              p.mb-0 Producen vocalizaciones laríngeas especializadas, generalmente en pulsos de alta frecuencia, emitidos por la boca o las fosas nasales. En algunas especies, la hoja nasal interviene en la orientación y dirección de estas señales utilizadas para la ecolocalización. 
       .col-sm-6.col-lg-3.d-none.d-xl-block
         figure
           img(data-aos="fade-down-right", src="@/assets/curso/tema3/2.png", alt="")
@@ -56,7 +56,7 @@
             .col-lg-8
               .py-4
                 h5.mb-2 Ejemplo de aplicación
-                p.mb-0 En especies de la familia Dendrobatidae (por ejemplo,  Nymphargus pijao o especies del género Dendrobates), la caracterización de la tasa de emisión de cantos de anuncio, sumada a la frecuencia pico y a la duración de los pulsos, se utiliza como un carácter taxonómico diagnóstico fundamental para diferenciar especies crípticas que no presentan variaciones morfológicas o decoloración evidentes en campo. 
+                p.mb-0 En especies de la familia Dendrobatidae (por ejemplo,  #[em Nymphargus pijao] o especies del género #[em Dendrobates]), la caracterización de la tasa de emisión de cantos de anuncio, sumada a la frecuencia pico y a la duración de los pulsos, se utiliza como un carácter taxonómico diagnóstico fundamental para diferenciar especies crípticas que no presentan variaciones morfológicas o decoloración evidentes en campo. 
 
     .titulo-sexto.color-acento-contenido.mb-4
       h5 Tabla 2.
@@ -76,7 +76,7 @@
             td(colspan="3") Tasa de emisión de cantos, frecuencia pico y duración de los pulsos. 
           tr(style="background-color: #FFFFFF")
             td #[strong Precisión taxonómica]
-            td(colspan="3") Nymphargus pijao pertenece a Centrolenidae. El género Dendrobates pertenece a Dendrobatidae; ambos ejemplos no deben presentarse como integrantes de una misma familia. 
+            td(colspan="3") #[em Nymphargus pijao] pertenece a Centrolenidae. El género #[em Dendrobates] pertenece a Dendrobatidae; ambos ejemplos no deben presentarse como integrantes de una misma familia. 
           tr(style="background-color: #FFFFFF")
             td #[strong Interpretación]
             td(colspan="3") La utilidad diagnóstica de cada parámetro debe establecerse para las especies comparadas. Considere la temperatura y la variación individual o geográfica. 

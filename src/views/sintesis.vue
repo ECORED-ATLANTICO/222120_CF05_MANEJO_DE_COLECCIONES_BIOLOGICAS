@@ -19,7 +19,7 @@
           figure
             img(src='@/assets/curso/sinte-2.png', alt='')
         .col-lg-11
-          p.mb-0 La gestión de la información comprende la conservación de los archivos originales, el procesamiento documentado del audio y la vinculación de las anotaciones y los metadatos. El uso de software especializado, del estándar Darwin Core y de los formatos de la colección facilita la revisión y preparación de los registros para su depósito. La aplicación de los requisitos ambientales y de las medidas de seguridad, salud en el trabajo y bioseguridad acompaña todo el proceso y contribuye a obtener información de calidad para el estudio y la conservación de la biodiversidad. 
+          p.mb-0 La gestión de la información comprende la conservación de los archivos originales, el procesamiento documentado del audio y la vinculación de las anotaciones y los metadatos. El uso de #[em software] especializado, del estándar Darwin Core y de los formatos de la colección facilita la revisión y preparación de los registros para su depósito. La aplicación de los requisitos ambientales y de las medidas de seguridad, salud en el trabajo y bioseguridad acompaña todo el proceso y contribuye a obtener información de calidad para el estudio y la conservación de la biodiversidad. 
 
     .row.justify-content-center
       .col-lg-12.mb-5

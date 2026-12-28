@@ -85,7 +85,7 @@
           p.mb-0 Información requerida para documentar el registro, como nombre del archivo, sujeto o especie, fecha, hora, país, departamento, municipio, localidad, latitud, longitud, nombre y apellido del colector o sonidista, metodología y descripción del lugar.  
       .tarjeta.bg-primario-p10.p-4(titulo="Campos sugeridos (amarillo)")
         div.p-4
-          p.mb-0 Información que amplía las posibilidades de análisis, como tipo de sonido, comportamiento, modo de identificación, determinador, hábitat, clima, estrato, temperatura, tipo de preparación del espécimen de referencia (voucher) y cantidad. 
+          p.mb-0 Información que amplía las posibilidades de análisis, como tipo de sonido, comportamiento, modo de identificación, determinador, hábitat, clima, estrato, temperatura, tipo de preparación del espécimen de referencia (#[em voucher]) y cantidad. 
       .tarjeta.bg-primario-p10.p-4(titulo="Campos opcionales (naranja)")
         div.p-4
           p.mb-0 Calidad de la grabación, estructura social, sexo, estadio, información taxonómica detallada (filo, clase, orden, familia, género y epíteto específico), elevación y marca del micrófono. 
@@ -100,7 +100,7 @@
             p.mb-0(data-aos="fade-up") La aplicación del estándar Darwin Core y el diligenciamiento del formato de migración de la colección permiten organizar los metadatos de manera consistente y facilitar su intercambio y consulta. Antes de entregar la información, es necesario verificar que los campos requeridos estén completos y que los identificadores correspondan con los archivos sonoros y sus anotaciones. Esta revisión fortalece la trazabilidad de los registros y facilita su incorporación a la colección. 
 
     p Una grabación adquiere valor científico cuando conserva la información que permite comprender su origen y sus condiciones de captura.  
-    p.mb-5 Consulte el podcast «Una grabación con historia», que invita a reconocer la relación entre los archivos sonoros, las anotaciones y los metadatos. Al finalizar, identifique un dato que deba verificar en un registro y señale dónde podría comprobarlo sin recurrir a suposiciones. 
+    p.mb-5 Consulte el pódcast «Una grabación con historia», que invita a reconocer la relación entre los archivos sonoros, las anotaciones y los metadatos. Al finalizar, identifique un dato que deba verificar en un registro y señale dónde podría comprobarlo sin recurrir a suposiciones. 
 
     .row.justify-content-center.align-items-center.z-2
       .col-lg-8
@@ -168,7 +168,7 @@
             img(src='@/assets/curso/tema7/6.png', alt='')
         .col-lg
           .p-4
-            p.mb-0(data-aos="fade-up") La selección y el uso del software deben responder a los objetivos del estudio, las características de las señales y los requisitos de la colección de destino. Conservar los archivos originales, documentar los ajustes realizados y revisar los resultados del procesamiento y de la identificación automática contribuye a mantener la integridad y la trazabilidad de la información acústica, y facilita su análisis y uso posterior. 
+            p.mb-0(data-aos="fade-up") La selección y el uso de #[em software] deben responder a los objetivos del estudio, las características de las señales y los requisitos de la colección de destino. Conservar los archivos originales, documentar los ajustes realizados y revisar los resultados del procesamiento y de la identificación automática contribuye a mantener la integridad y la trazabilidad de la información acústica, y facilita su análisis y uso posterior. 
 
 </template>
 

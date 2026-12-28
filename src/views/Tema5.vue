@@ -24,7 +24,7 @@
             li #[strong Información espacial:] ubicación de puntos, líneas y polígonos mediante coordenadas asociadas a un sistema de referencia, como WGS 84, o a una proyección cartográfica. 
             li #[strong Información alfanumérica:] datos taxonómicos, fecha, hora, nombre del sonidista, grupo biológico y código único del espécimen. 
       .col-lg-4
-        p.mb-0 En campo, las coordenadas de los sitios de muestreo y de las grabadoras autónomas se registran mediante dispositivos GPS o aplicaciones SIG móviles, como #[em Avenza Maps], #[em QField] y #[em Mergin Maps]. 
+        p.mb-0 En campo, las coordenadas de los sitios de muestreo y de las grabadoras autónomas se registran mediante dispositivos GPS o aplicaciones SIG móviles, como Avenza Maps, QField y Mergin Maps. 
 
     .titulo-sexto.color-acento-contenido.mb-4
       h5 Tabla 5.

@@ -80,11 +80,6 @@
             td Grabadora y micrófono unidireccional con soporte antivibración; cable compatible.
             td Termómetro ambiental, higrómetro, audífonos y tarjeta SD.
           tr(style="background-color: #FFFFFF")
-            td #[strong Murciélagos]
-            td Frecuentemente ultrasónica
-            td Grabadora de espectro completo y micrófono ultrasónico; tasa compatible con la frecuencia máxima.
-            td Tarjeta SD con capacidad y velocidad suficientes para el equipo y la configuración.
-          tr(style="background-color: #FFFFFF")
             td #[strong Aves]
             td Principalmente audible
             td Grabadora y micrófono; parábola cuando sea adecuada para la distancia y la señal.
@@ -115,14 +110,14 @@
           img(data-aos="fade-down-right", src="@/assets/curso/tema4/7.png", alt="")
     
     p Antes de iniciar una grabación, verifique que el alistamiento de sus recursos esté completo.  
-    p.mb-4 Consulte el podcast «Antes de pulsar grabar», que presenta una situación práctica sobre la preparación de equipos para el trabajo de campo. Después revisar su contenido, escriba tres comprobaciones que realizaría antes de una salida y explique qué problema permite prevenir cada una. 
+    p.mb-4 Consulte el pódcast «Antes de pulsar grabar», que presenta una situación práctica sobre la preparación de equipos para el trabajo de campo. Después de revisar su contenido, escriba tres comprobaciones que realizaría antes de una salida y explique qué problema permite prevenir cada una. 
     .row.justify-content-center.align-items-center.z-2
       .col-lg-8
         .bg-audio.rounded-4.p-4.py-xl-0
           .row.align-items-center.justify-content-center
             .col-sm-8.col-lg-8
               TarjetaAudio.mb-3(
-                texto="Misión Médica: cuidar la vida también exige protección"
+                texto="Antes de pulsar grabar"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = true")
@@ -144,17 +139,17 @@
             p.mb-2 Registra de forma directa las vocalizaciones de un individuo o especie, documentando hora, duración, distancia y condiciones de grabación. 
             ul.checklist.ms-3
               li #[strong Posicionamiento:] mantenga una postura firme y oriente el micrófono hacia el organismo. 
-              li #[strong Ajuste de ganancia:] evite la saturación (clipping) y conserve el nivel durante toda la grabación. 
+              li #[strong Ajuste de ganancia:] evite la saturación (#[em clipping]) y conserve el nivel durante toda la grabación. 
               li #[strong Registro de metadatos:] al finalizar la secuencia, dicte los datos fijos y variables mediante una marca de voz. 
           .col-lg-4
             figure
               img(src='@/assets/curso/tema4/8.png')   
         .row.justify-content-center.align-items-center
           .col-lg-7
-            h4 Grabación pasiva autónoma con AudioMoth Caso de la Reserva Natural Los Yátaros 
+            h4 Grabación pasiva autónoma con AudioMoth: caso de la Reserva Natural Los Yátaros 
             p.mb-2 Utiliza grabadoras automáticas para registrar sonidos mediante ciclos programados, sin intervención permanente del operador. 
             ul.checklist.ms-3
-              li #[strong Programación:] sincronice el reloj con #[em AudioMothTime] (UTC-5) y configure los ciclos en #[em AudioMothConfig]. 
+              li #[strong Programación:] sincronice el reloj con AudioMothTime (UTC-5) y configure los ciclos en AudioMothConfig. 
               li #[strong Espectro audible:] 32 kHz, ganancia alta, registros de 1 minuto cada 30 minutos durante las 24 horas. Instalación a 1,5 m del suelo. 
               li #[strong Ultrasonido:] 384 kHz, ganancia alta, registros de 1 minuto cada 30 minutos entre las 16:30 y las 06:00. Instalación a 2,5 m del suelo. 
           .col-lg-4
@@ -166,23 +161,6 @@
         .cajon.color-acento-contenido.p-4
           p Consulte las dos modalidades de grabación acústica y compare sus procedimientos. Identifique las diferencias entre la grabación focal y el monitoreo acústico autónomo, tomando como referencia el ejemplo de programación utilizado en Los Yátaros. 
           p.mb-0 En ambos casos, registre y documente la ubicación geográfica del punto de grabación, incluyendo coordenadas, altitud y características del entorno, para garantizar la trazabilidad y contextualización de los registros acústicos. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 </template>

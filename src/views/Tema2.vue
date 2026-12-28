@@ -54,28 +54,28 @@
         .row.justify-content-center.align-items-center
           .col-lg-5
             h4 Cantos de anuncio 
-            p.mb-4.mb-lg-0 señales emitidas principalmente por machos para delimitar territorios o atraer parejas, frecuentes en anuros y aves. Suelen presentar patrones repetitivos que facilitan la identificación de individuos y especies. 
+            p.mb-4.mb-lg-0 Señales emitidas principalmente por machos para delimitar territorios o atraer parejas, frecuentes en anuros y aves. Suelen presentar patrones repetitivos que facilitan la identificación de individuos y especies. 
           .col-lg-6
             figure
               img(src='@/assets/curso/tema2/8.png')          
         .row.justify-content-center.align-items-center
           .col-lg-5
             h4 Llamadas territoriales y de alarma 
-            p.mb-4.mb-lg-0 señales que advierten de la presencia de rivales o depredadores. Cumplen funciones de defensa del territorio, advertencia y protección del grupo. 
+            p.mb-4.mb-lg-0 Señales que advierten de la presencia de rivales o depredadores. Cumplen funciones de defensa del territorio, advertencia y protección del grupo. 
           .col-lg-6
             figure
               img(src='@/assets/curso/tema2/9.png')          
         .row.justify-content-center.align-items-center
           .col-lg-5
             h4 Señales de socorro y cortejo 
-            p.mb-4.mb-lg-0 emisiones asociadas a situaciones de vulnerabilidad o interacciones reproductivas. Permiten expresar estados de alerta, atraer posibles parejas y facilitar el reconocimiento entre individuos. 
+            p.mb-4.mb-lg-0 Emisiones asociadas a situaciones de vulnerabilidad o interacciones reproductivas. Permiten expresar estados de alerta, atraer posibles parejas y facilitar el reconocimiento entre individuos. 
           .col-lg-6
             figure
               img(src='@/assets/curso/tema2/10.png')          
         .row.justify-content-center.align-items-center
           .col-lg-5
             h4 Pulsos de ecolocalización 
-            p.mb-4.mb-lg-0 señales utilizadas por quirópteros y mamíferos marinos para orientarse, reconocer el entorno y localizar presas. El análisis de sus ecos permite identificar distancias, obstáculos y movimientos. 
+            p.mb-4.mb-lg-0 Señales utilizadas por quirópteros y mamíferos marinos para orientarse, reconocer el entorno y localizar presas. El análisis de sus ecos permite identificar distancias, obstáculos y movimientos. 
           .col-lg-6
             figure
               img(src='@/assets/curso/tema2/11.png')          
@@ -103,19 +103,19 @@
         TabsA.bg-primario-p20.mb-4.z-2
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Frecuencia mínima (f<sub>mínima</sub>)")
             div.p-4
-              p.mb-0 límite inferior de frecuencia en el que se detecta energía de la señal de interés. Permite identificar el inicio del rango frecuencial ocupado por la emisión acústica. 
+              p.mb-0 Límite inferior de frecuencia en el que se detecta energía de la señal de interés. Permite identificar el inicio del rango frecuencial ocupado por la emisión acústica. 
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Frecuencia máxima (f<sub>máxima</sub>)")
             div.p-4
-              p.mb-0 límite superior de frecuencia de la señal de interés. Ayuda a determinar la extensión del rango frecuencial y sus componentes más agudos. 
+              p.mb-0 Límite superior de frecuencia de la señal de interés. Ayuda a determinar la extensión del rango frecuencial y sus componentes más agudos. 
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Frecuencia pico (f<sub>pico</sub>)")
             div.p-4
-              p.mb-0 frecuencia en la que se concentra la mayor energía de la señal. En el espectro de potencia promedio de Raven Pro, el máximo puede representarse de forma normalizada con referencia a 0 dB. 
+              p.mb-0 Frecuencia en la que se concentra la mayor energía de la señal. En el espectro de potencia promedio de Raven Pro, el máximo puede representarse de forma normalizada con referencia a 0 dB. 
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Frecuencias del 5 % (f<sub>5 %</sub>) y del 95 % (f<sub>95 %</sub>)")
             div.p-4
-              p.mb-0 cuantiles que delimitan el intervalo en el que se concentra el 90 % de la energía de la señal analizada. Permiten describir su distribución energética y amplitud frecuencial. 
+              p.mb-0 Cuantiles que delimitan el intervalo en el que se concentra el 90 % de la energía de la señal analizada. Permiten describir su distribución energética y amplitud frecuencial. 
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Duración del pulso e intervalo interpulso")
             div.p-4 
-              p.mb-0 tiempo entre el inicio (\(t_0\)) y el final (\(t_f\)) de un pulso, y tiempo transcurrido entre pulsos consecutivos, respectivamente. Estas medidas permiten caracterizar el ritmo, la repetición y la estructura temporal de las emisiones acústicas. 
+              p.mb-0 Tiempo entre el inicio (\(t_0\)) y el final (\(t_f\)) de un pulso, y tiempo transcurrido entre pulsos consecutivos, respectivamente. Estas medidas permiten caracterizar el ritmo, la repetición y la estructura temporal de las emisiones acústicas. 
 
     p.z-2 Para analizar grandes volúmenes de datos del monitoreo acústico pasivo (MAP), se utilizan plataformas como ARBIMON. Estas herramientas facilitan la identificación de patrones de actividad diurna y nocturna y la caracterización de los paisajes sonoros. 
     p.mb-5.z-2 El análisis de una grabación en Raven Pro sigue esta secuencia: 

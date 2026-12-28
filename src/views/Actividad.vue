@@ -56,7 +56,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce que 48 kHz supera el doble de 20 kHz y que WAV PCM conserva el audio sin compresión. Esta configuración no es una exigencia universal para todos los grupos.',
+            'Reconoce que 48 kHz supera el doble de 20 kHz y que WAV PCM conserva el audio sin compresión. Esta configuración no es una exigencia universal para todos los grupos.',
           mensaje_incorrecto:
             'Revise la relación entre la frecuencia objetivo y la tasa de muestreo. Para este caso, 48 kHz y WAV PCM cumplen ambas condiciones; también debe verificar la respuesta del micrófono.',
         },
@@ -93,7 +93,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Identifica la necesidad de revisar las capacidades del modelo y probar su programación. El funcionamiento de un equipo no debe generalizarse a todos los registradores.',
+            'Identifica la necesidad de revisar las capacidades del modelo y probar su programación. El funcionamiento de un equipo no debe generalizarse a todos los registradores.',
           mensaje_incorrecto:
             'Revise la compatibilidad del equipo y el micrófono con las señales previstas. Consulte el manual del modelo y realice una prueba; no suponga que todos los equipos funcionan igual.',
         },
@@ -126,7 +126,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Distingue la geofonía, formada por sonidos de origen natural no biológico, de los sonidos producidos por organismos o actividades humanas.',
+            'Distingue la geofonía, formada por sonidos de origen natural no biológico, de los sonidos producidos por organismos o actividades humanas.',
           mensaje_incorrecto:
             'Revise los componentes del paisaje sonoro: la geofonía corresponde a fuentes naturales no biológicas; la biofonía, a organismos; y la antropofonía, a actividades humanas.',
         },
@@ -163,7 +163,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce que la marca de voz debe documentar el evento sin cubrir la señal biológica. Para preparar el corte, siga además los requisitos de la colección de destino.',
+            'Reconoce que la marca de voz debe documentar el evento sin cubrir la señal biológica. Para preparar el corte, siga además los requisitos de la colección de destino.',
           mensaje_incorrecto:
             'Revise el momento de documentar los metadatos: dicte la marca de voz después de la secuencia biológica. Evite superponer la voz al sonido que necesita analizar.',
         },
@@ -200,7 +200,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relaciona la configuración del análisis con la señal y el objetivo de medición. Documente los ajustes para facilitar la comparación de resultados.',
+            'Relaciona la configuración del análisis con la señal y el objetivo de medición. Documente los ajustes para facilitar la comparación de resultados.',
           mensaje_incorrecto:
             'Revise el objetivo del análisis y las características de la señal. Los parámetros deben responder a la resolución necesaria y quedar documentados; no existe un ajuste óptimo universal.',
         },
@@ -237,7 +237,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Prioriza la conservación del original y el procesamiento sobre copias. La compresión con pérdida puede descartar información que una conversión posterior no recupera.',
+            'Prioriza la conservación del original y el procesamiento sobre copias. La compresión con pérdida puede descartar información que una conversión posterior no recupera.',
           mensaje_incorrecto:
             'Revise la conservación de los archivos: mantenga el original sin compresión. Convertir un MP3 a WAV o cambiar su extensión no restituye la información descartada.',
         },
@@ -274,7 +274,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce que el sistema de referencia y las unidades deben ser coherentes con el cálculo. Documente la posición del observador, el rumbo y la distancia utilizados.',
+            'Reconoce que el sistema de referencia y las unidades deben ser coherentes con el cálculo. Documente la posición del observador, el rumbo y la distancia utilizados.',
           mensaje_incorrecto:
             'Revise las unidades y el sistema de referencia. Para aplicar desplazamientos en metros, utilice un sistema proyectado adecuado y documente sus parámetros; no confunda al observador con el animal.',
         },
@@ -311,7 +311,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relaciona la distribución de los puntos con el diseño y la diversidad de ambientes. La accesibilidad debe considerarse sin sustituir los objetivos del muestreo.',
+            'Relaciona la distribución de los puntos con el diseño y la diversidad de ambientes. La accesibilidad debe considerarse sin sustituir los objetivos del muestreo.',
           mensaje_incorrecto:
             'Revise el diseño del muestreo. Concentrar equipos por comodidad puede dejar hábitats sin representar; distribuya los puntos según la variabilidad del área y las condiciones de seguridad.',
         },
@@ -348,7 +348,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Distingue la conservación del registro de su aptitud para una medición. La saturación puede alterar los parámetros; documente la limitación y no invente valores.',
+            'Distingue la conservación del registro de su aptitud para una medición. La saturación puede alterar los parámetros; documente la limitación y no invente valores.',
           mensaje_incorrecto:
             'Revise el control de calidad: bajar el volumen no recupera la señal recortada. Evalúe qué análisis admite, documente sus limitaciones y exclúyala de las mediciones afectadas.',
         },
@@ -385,7 +385,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce que debe diferenciar el registro acústico de la captura o manipulación y revisar las condiciones del lugar. Verifique los requisitos con la institución y la autoridad competente.',
+            'Reconoce que debe diferenciar el registro acústico de la captura o manipulación y revisar las condiciones del lugar. Verifique los requisitos con la institución y la autoridad competente.',
           mensaje_incorrecto:
             'Revise el alcance del proyecto y las reglas del área. La grabación, la captura y el acceso al sitio pueden tener requisitos distintos; no los deduzca solo del término espécimen de audio.',
         },
@@ -419,7 +419,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Identifica la frecuencia pico como la frecuencia de mayor energía según el análisis. Distíngala de la duración y de los límites de frecuencia de la señal.',
+            'Identifica la frecuencia pico como la frecuencia de mayor energía según el análisis. Distíngala de la duración y de los límites de frecuencia de la señal.',
           mensaje_incorrecto:
             'Revise los parámetros acústicos: la frecuencia pico corresponde a la mayor energía, mientras que la duración y los límites de frecuencia describen otras propiedades.',
         },
@@ -455,7 +455,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Selecciona el hidrófono como transductor para el medio acuático. Compruebe su compatibilidad con la grabadora y las condiciones de instalación.',
+            'Selecciona el hidrófono como transductor para el medio acuático. Compruebe su compatibilidad con la grabadora y las condiciones de instalación.',
           mensaje_incorrecto:
             'Revise el medio de propagación: las señales subacuáticas requieren un hidrófono y un sistema de grabación compatible. Los micrófonos aéreos no sustituyen esa función.',
         },
@@ -492,7 +492,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce Darwin Core como un estándar de datos. La colección establece el formato de entrega y los campos requeridos; DwC no es una extensión de archivo sonoro.',
+            'Reconoce Darwin Core como un estándar de datos. La colección establece el formato de entrega y los campos requeridos; DwC no es una extensión de archivo sonoro.',
           mensaje_incorrecto:
             'Revise la función de Darwin Core: ofrece términos para estructurar datos de biodiversidad. No es una extensión de audio ni un programa de identificación automática.',
         },
@@ -528,7 +528,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relaciona la ecoacústica con el paisaje sonoro y los procesos ecológicos. Este enfoque complementa el estudio de las señales de organismos y especies.',
+            'Relaciona la ecoacústica con el paisaje sonoro y los procesos ecológicos. Este enfoque complementa el estudio de las señales de organismos y especies.',
           mensaje_incorrecto:
             'Revise la escala de análisis: la ecoacústica estudia las relaciones ecológicas del paisaje sonoro, mientras la bioacústica aborda las señales de los organismos.',
         },
@@ -565,7 +565,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce que el contexto ambiental y biológico ayuda a interpretar diferencias entre señales. Registre esos datos y distinga lo observado de lo estimado.',
+            'Reconoce que el contexto ambiental y biológico ayuda a interpretar diferencias entre señales. Registre esos datos y distinga lo observado de lo estimado.',
           mensaje_incorrecto:
             'Revise los factores que pueden influir en las señales. Necesita documentar el hábitat, la ubicación, las condiciones ambientales y el comportamiento para interpretar su variabilidad.',
         },
@@ -602,7 +602,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Prioriza la revisión de evidencia antes de decidir sobre el uso de los registros. Corrija solo datos comprobables y evalúe las limitaciones de lo que no pueda recuperar.',
+            'Prioriza la revisión de evidencia antes de decidir sobre el uso de los registros. Corrija solo datos comprobables y evalúe las limitaciones de lo que no pueda recuperar.',
           mensaje_incorrecto:
             'Revise las fuentes del evento antes de aceptar o descartar los registros. No invente metadatos: contraste evidencias, documente las correcciones y señale los datos no recuperados.',
         },
@@ -639,7 +639,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce que la distancia y la iluminación pueden influir en el comportamiento. Aplique el protocolo y observe la respuesta del organismo, sin asumir una regla idéntica para todas las especies.',
+            'Reconoce que la distancia y la iluminación pueden influir en el comportamiento. Aplique el protocolo y observe la respuesta del organismo, sin asumir una regla idéntica para todas las especies.',
           mensaje_incorrecto:
             'Revise las condiciones de captura: reduzca la perturbación mediante una distancia prudente y una iluminación acorde con el protocolo. Cambiar el formato no corrige la alteración del comportamiento.',
         },
@@ -676,7 +676,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Distingue la unidad de muestreo en campo de la unidad de análisis. Esta definición ayuda a organizar el esfuerzo y comparar los registros según el diseño.',
+            'Distingue la unidad de muestreo en campo de la unidad de análisis. Esta definición ayuda a organizar el esfuerzo y comparar los registros según el diseño.',
           mensaje_incorrecto:
             'Revise las unidades del diseño: el punto fijo define dónde se muestrea; el segmento de un minuto define qué porción del audio se analiza. No deben confundirse.',
         },
@@ -713,7 +713,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Distingue limpieza, desinfección y esterilización. Aplique el procedimiento validado para reducir la contaminación cruzada sin deteriorar los instrumentos.',
+            'Distingue limpieza, desinfección y esterilización. Aplique el procedimiento validado para reducir la contaminación cruzada sin deteriorar los instrumentos.',
           mensaje_incorrecto:
             'Revise el procedimiento de bioseguridad: el alcohol al 70 % no sustituye por sí solo la esterilización. El tratamiento debe corresponder al instrumento y al objetivo del protocolo.',
         },
@@ -750,7 +750,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relaciona los componentes del registro mediante identificadores y documentación. Un código de anotación específico no sustituye los metadatos ni constituye una regla universal de Darwin Core.',
+            'Relaciona los componentes del registro mediante identificadores y documentación. Un código de anotación específico no sustituye los metadatos ni constituye una regla universal de Darwin Core.',
           mensaje_incorrecto:
             'Revise la vinculación de los archivos: utilice identificadores y documente su relación. El nombre de una especie o un código aislado no permite reconstruir por sí solo el registro.',
         },

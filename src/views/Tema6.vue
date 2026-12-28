@@ -50,7 +50,10 @@
             .col-lg-3
               figure
                 img.imgw-125.mb-4.mb-lg-0(src="@/assets/curso/tema6/4.png", alt="alt")
-    
+
+    h4.titulo-cuarto.mb-4
+      span Etapas de planeación del muestreo acústico
+
     .row.justify-content-center.align-items-center
       .col-sm-6.col-lg-3
         figure

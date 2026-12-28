@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Técnicas para el alistamiento de recursos y la recolección de especímenes de audio ',
     Description:
-      'Este componente formativo aborda los lineamientos técnicos, científicos y normativos para la planeación, captura, análisis y curaduría de especímenes de audio de la biodiversidad. El aprendiz desarrolla capacidades en bioacústica y ecoacústica, manejo de equipos y programas especializados (<em>Raven Pro y Audacity</em>), muestreo activo y pasivo, control de ruido, georreferenciación (SIG) y gestión de metadatos (<em>Darwin Core</em>), contribuyendo a la preservación del patrimonio bioacústico nacional, conforme a la normativa ambiental y de seguridad y salud en el trabajo.',
+      'Este componente formativo aborda los lineamientos técnicos, científicos y normativos para la planeación, captura, análisis y curaduría de especímenes de audio de la biodiversidad. El aprendiz desarrolla capacidades en bioacústica y ecoacústica, manejo de equipos y programas especializados (Raven Pro y Audacity), muestreo activo y pasivo, control de ruido, georreferenciación (SIG) y gestión de metadatos (Darwin Core), contribuyendo a la preservación del patrimonio bioacústico nacional, conforme a la normativa ambiental y de seguridad y salud en el trabajo.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
   },
@@ -77,6 +77,11 @@ export default {
             titulo: 'Tipos de hábitat',
             hash: 't_3_2',
           },
+          {
+            numero: '3.3',
+            titulo: 'Variabilidad de señales por especie',
+            hash: 't_3_3',
+          },
         ],
       },
       {
@@ -133,7 +138,7 @@ export default {
           },
           {
             numero: '6.2',
-            titulo: 'Definición de las unidades y el esfuerzo de muestreo',
+            titulo: 'Control de sesgos',
             hash: 't_6_2',
           },
         ],
@@ -175,7 +180,7 @@ export default {
           },
           {
             numero: '8.2',
-            titulo: 'Normativa de seguridad y salud en el trabajo',
+            titulo: 'Gestión de seguridad y salud en el trabajo',
             hash: 't_8_2',
           },
         ],
@@ -222,6 +227,61 @@ export default {
     ],
   },
   glosario: [
+    {
+      termino: 'Antropofonía',
+      significado:
+        'Conjunto de sonidos generados por las actividades humanas que forman parte del paisaje sonoro.',
+    },
+    {
+      termino: 'Bioacústica',
+      significado:
+        'Disciplina científica que estudia la producción, propagación y recepción de sonidos en los animales, así como sus funciones comportamentales y ecológicas.',
+    },
+    {
+      termino: 'Biofonía',
+      significado:
+        'Componente del paisaje sonoro constituido por la totalidad de las señales acústicas producidas por los organismos vivos de un ecosistema.',
+    },
+    {
+      termino: 'Colección biológica',
+      significado:
+        'Repositorio organizado de especímenes biológicos y sus datos asociados, preservados conforme a estándares científicos para apoyar la investigación y la conservación.',
+    },
+    {
+      termino: 'Contaminación cruzada',
+      significado:
+        'Transferencia no deseada de material biológico, ADN o agentes patógenos entre muestras, especímenes o instrumentos de recolección.',
+    },
+    {
+      termino: 'Corte de audio',
+      significado:
+        'Segmento procesado y estandarizado de una grabación original que reúne la señal biológica de interés, el fondo ambiental y la marca de voz con los metadatos.',
+    },
+    {
+      termino: 'Darwin Core (DwC)',
+      significado:
+        'Estándar internacional de metadatos diseñado para facilitar la publicación e integración de información sobre la diversidad biológica.',
+    },
+    {
+      termino: 'Ecoacústica',
+      significado:
+        'Disciplina que estudia las propiedades ecológicas de los paisajes sonoros y los patrones acústicos a escala de comunidad y ecosistema.',
+    },
+    {
+      termino: 'Espectrograma',
+      significado:
+        'Representación gráfica de la variación de las frecuencias de una señal en el tiempo, en la que la intensidad de la energía se indica mediante una escala de colores.',
+    },
+    {
+      termino: 'Espécimen de audio',
+      significado:
+        'Unidad de información científica integrada por un corte de audio procesado (.WAV), sus anotaciones de tiempo y frecuencia (.TXT) y sus metadatos curados según el estándar <em>Darwin Core</em> (DwC).',
+    },
+    {
+      termino: 'Espécimen silvestre',
+      significado:
+        'Todo organismo silvestre de la diversidad biológica vivo o muerto, o cualquiera de sus productos, partes o derivados.',
+    },
     {
       termino: 'Frecuencia pico (fpico)',
       significado:
@@ -336,18 +396,28 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Diana Zuleyi Cruz Gonzáles',
+          cargo: 'Instructora G20',
+          centro: 'Centro Biotecnológico del Caribe. Regional Cesar',
         },
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Margarita Inés Viloria Villegas',
+          cargo: 'Profesional G04',
+          centro: 'Centro Biotecnológico del Caribe. Regional Cesar',
         },
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
+          nombre: 'Jhon Cesar Neita',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Daniel Jara Hurtado',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Jair Coll Gallardo',
+          cargo: 'Evaluador Instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -356,12 +426,12 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Diseñador de contenidos',
+          nombre: 'Carmen Alicia Martínez Torres',
+          cargo: 'Diseñadora de contenidos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Nombre responsable',
+          nombre: 'Fabio Fonseca Arguelles',
           cargo: 'Desarrollador <i>full stack</i>',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
@@ -381,22 +451,17 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Luz Karime Amaya Cabra',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
-        },
-        {
           nombre: 'Laura Daniela Burgos Rueda',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
+          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Jonathan Adié Villafañe',
-          cargo: 'Validador y vinculador de recursos educativos digitales',
+          nombre: 'Luz Karime Amaya Cabra',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Karine Isabel Ospino Fritz',
+          nombre: 'Luis Gabriel Urueta',
           cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },

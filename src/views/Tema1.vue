@@ -55,7 +55,7 @@
           .row.justify-content-center.align-items-center
             .col-lg-9
               h5 ¿SABÍAS QUÉ?
-              p.mb-4.mb-lg-0 Un espécimen de audio científico integra una señal sonora digitalizada en alta fidelidad y sin comprensión, su delimitación analitica mediante anotaciones espectrales y metadatos fijos y variables organizados bajo estándares como Darwin Core. Esto facilita su trazabilidad y reproductibilidad analítica.
+              p.mb-4.mb-lg-0 Un espécimen de audio científico integra una señal sonora digitalizada en alta fidelidad y sin compresión, su delimitación analitica mediante anotaciones espectrales y metadatos fijos y variables, organizados bajo estándares como Darwin Core. Esto facilita su trazabilidad y reproductibilidad analítica.
             .col-sm-6.col-lg-3
               figure
                 img(data-aos="fade-down-right", src="@/assets/curso/tema1/4.png", alt="")
@@ -199,7 +199,7 @@
           .row.justify-content-center.align-items-center
             .col-lg-9
               h5 ¿SABÍAS QUÉ?
-              p.mb-4.mb-lg-0 El uso nocturno de iluminación de luz roja en lugar de luz blanca durante el registro nocturno de anos minimiza la perturbación visual y el estrés del individuo, permitiendo que mantenga su tasa de emisión de cantos sin alterar su comportamiento natural.
+              p.mb-4.mb-lg-0 El uso de iluminación de luz roja en lugar de luz blanca durante el registro nocturno de anuros minimiza la perturbación visual y el estrés del individuo, permitiendo que mantenga su tasa de emisión de cantos sin alterar su comportamiento natural.
             .col-sm-6.col-lg-3
               figure
                 img(data-aos="fade-down-right", src="@/assets/curso/tema1/4.png", alt="")
